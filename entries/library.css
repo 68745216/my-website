@@ -1,0 +1,82 @@
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f6f8fa;
+  color: #222;
+}
+
+.nav {
+  margin: 30px;
+}
+
+.back-link {
+  font-size: 18px;
+  padding: 12px 26px;
+  background-color: #007bff;
+  color: white;
+  border-radius: 14px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+  transition: all 0.2s ease-in-out;
+}
+
+.back-link:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.banner {
+  display: flex;
+  justify-content: center;
+  margin: 30px auto;
+}
+
+.banner-img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.page-header {
+  text-align: center;
+  font-size: 28px;
+  margin: 30px 0;
+}
+
+.library-container {
+  max-width: 850px;
+  margin: 0 auto 60px auto;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.content-box h2.badge {
+  display: inline-block;
+  padding: 6px 18px;
+  font-size: 14px;
+  color: white;
+  background-color: #6ea8fe;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.content-box p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.content-box ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+
+.content-box li {
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
